@@ -13,7 +13,7 @@ const configStore = useConfigStore()
 
 <style lang="scss" scoped>
 .logo {
-  // @include mixins.flex-cc;
+  @include flex-cc;
   height: var(--header-height);
   overflow: hidden;
 
@@ -22,7 +22,7 @@ const configStore = useConfigStore()
     font-size: 18px;
     font-weight: 600;
     color: var(--el-color-primary);
-    // @include mixins.text-ellipsis;
+    @include text-ellipsis;
     transition: all 0.3s;
   }
 

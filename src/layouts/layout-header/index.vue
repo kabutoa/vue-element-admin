@@ -12,13 +12,13 @@
 
 <style lang="scss" scoped>
 .el-header {
-  //   @include mixins.flex-ac;
+  @include flex-ac;
   gap: 12px;
   border-bottom: 1px solid var(--el-border-color);
 }
 
 .header-right {
-  //   @include mixins.flex-ac;
+  @include flex-ac;
   gap: 12px;
   margin-left: auto;
 }

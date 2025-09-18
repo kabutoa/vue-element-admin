@@ -8,6 +8,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 import AutoImport from 'unplugin-auto-import/vite'
 import Components from 'unplugin-vue-components/vite'
 import { ElementPlusResolver } from 'unplugin-vue-components/resolvers'
+import ElementPlus from 'unplugin-element-plus/vite'
 
 import Inspect from 'vite-plugin-inspect'
 // import legacy from '@vitejs/plugin-legacy'
@@ -43,11 +44,7 @@ export default defineConfig(({ mode }) => {
         },
         // 允许在template中直接使用vue api
         vueTemplate: true,
-        resolvers: [
-          ElementPlusResolver({
-            importStyle: 'sass',
-          }),
-        ],
+        resolvers: [ElementPlusResolver()],
       }),
       Components({
         // 指定组件目录，自动注册为全局组件
@@ -55,7 +52,14 @@ export default defineConfig(({ mode }) => {
         // 深度扫描组件目录
         // deep: true,
         dts: 'src/typings/components.d.ts',
-        resolvers: [ElementPlusResolver()],
+        resolvers: [
+          ElementPlusResolver({
+            importStyle: 'sass',
+          }),
+        ],
+      }),
+      ElementPlus({
+        useSource: true,
       }),
     ],
     resolve: {
@@ -70,7 +74,10 @@ export default defineConfig(({ mode }) => {
     css: {
       preprocessorOptions: {
         scss: {
-          additionalData: `@use "@/assets/css/theme.scss" as *;`,
+          additionalData: `
+            @use "@/styles/theme.scss" as *;
+            @use "@/styles/mixin.scss" as *;
+          `,
         },
       },
     },

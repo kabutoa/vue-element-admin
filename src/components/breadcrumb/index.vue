@@ -40,11 +40,11 @@ watch(
 
 <style lang="scss" scoped>
 .el-breadcrumb {
-  //   @include mixins.flex-ac;
+  @include flex-ac;
 }
 
 .breadcrumb-item-content {
-  //   @include mixins.flex-ac;
+  @include flex-ac;
   gap: 4px;
 }
 

@@ -1,4 +1,4 @@
 import 'minireset.css'
-import '@/assets/css/main.scss'
+import '@/styles/main.scss'
 
 export function install() {}

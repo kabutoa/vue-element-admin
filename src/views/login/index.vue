@@ -111,7 +111,7 @@ const resetForm = () => {
   height: 100%;
 
   &-bg {
-    // @include mixins.flex-cc;
+    @include flex-cc;
     background: linear-gradient(
       135deg,
       var(--el-color-primary) 0%,
@@ -134,7 +134,7 @@ const resetForm = () => {
   }
 
   &-form {
-    // @include mixins.flex-cc;
+    @include flex-cc;
 
     &-wrapper {
       width: 80%;
@@ -150,7 +150,7 @@ const resetForm = () => {
     }
 
     &-actions {
-      //   @include mixins.flex-ac;
+      @include flex-ac;
       justify-content: space-between;
       padding: 0 2px;
 
@@ -168,7 +168,7 @@ const resetForm = () => {
     }
 
     &-buttons {
-      //   @include mixins.flex-ac;
+      @include flex-ac;
       padding-top: 18px;
     }
   }
